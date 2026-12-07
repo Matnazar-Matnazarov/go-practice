@@ -1,16 +1,16 @@
 <div align="center">
     
-# 🚀 Go 30-Day Journey
+# 🚀 Go 40-Day Journey
 
 
 ![Go Version](https://img.shields.io/badge/Go-1.18%2B-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-43.3%25-00ADD8?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-82.5%25-00ADD8?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
-**Go dasturlash tilini 0 dan o'rganish: 30 kunlik mashqlar va loyihalar**
+**Go dasturlash tilini 0 dan o'rganish: 40 kunlik mashqlar va loyihalar**
 
-*Learning Go from scratch in 30 days. Daily notes, exercises, and mini-projects.*
+*Learning Go from scratch in 40 days. Daily notes, exercises, and mini-projects.*
 
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)](https://golang.org/)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat&logo=github)](https://github.com)
@@ -255,9 +255,9 @@ cd day-13
 
 ## 📚 O'rganish rejasi (Learning Plan)
 
-### 📅 30-Kunlik Reja
+### 📅 40-Kunlik Reja
 
-Bu loyiha 30 kunlik strukturalashtirilgan o'rganish rejasini taklif qiladi. Har bir kun yangi mavzular va amaliy mashqlarni o'z ichiga oladi.
+Bu loyiha 40 kunlik strukturalashtirilgan o'rganish rejasini taklif qiladi. Har bir kun yangi mavzular va amaliy mashqlarni o'z ichiga oladi.
 
 - **Kun 1-5**: Asosiy tushunchalar (o'zgaruvchilar, funksiyalar, ma'lumot turlari)
   - ✅ **Kun 1**: Package, import, o'zgaruvchilar, ma'lumot turlari, print funksiyalari
@@ -280,7 +280,26 @@ Bu loyiha 30 kunlik strukturalashtirilgan o'rganish rejasini taklif qiladi. Har 
 - **Kun 16-20**: Concurrency (goroutine, channel) - Advanced concurrency patterns
   - ✅ **Kun 16**: Advanced Concurrency Patterns (bounded concurrency, cancellation, leak prevention, graceful shutdown)
 - **Kun 21-25**: File I/O, error handling, testing - File operations, JSON/XML, testing frameworks
-- **Kun 26-30**: Loyihalar va amaliyot - Real-world projects and applications
+<!-- plan:start -->
+- **Kun 26-30**: Loyihalar va amaliyot
+  - ✅ **Kun 26**: Config Management (Environment variables)
+  - ✅ **Kun 27**: Graceful Shutdown & Signal Handling
+  - ✅ **Kun 28**: WebSocket & Real-Time Communication
+  - ✅ **Kun 29**: gRPC & Protocol Buffers
+  - ✅ **Kun 30**: Caching Patterns (In-Memory & Redis)
+- **Kun 31-35**: Production ko'nikmalari
+  - ✅ **Kun 31**: Rate Limiting (Token Bucket, IP limiter)
+  - ✅ **Kun 32**: Profiling & Performance (pprof, benchmarks)
+  - ✅ **Kun 33**: Advanced Testing (Mock, Stub, Fake, Fuzz, Golden, httptest)
+  - ⏳ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
+  - ⏳ **Kun 35**: Authentication (Password hashing, JWT, Auth middleware)
+- **Kun 36-40**: Arxitektura va yakuniy loyiha
+  - ⏳ **Kun 36**: Resilience Patterns (Retry, Exponential Backoff, Circuit Breaker)
+  - ⏳ **Kun 37**: Event-Driven: Pub/Sub va Background Job Queue
+  - ⏳ **Kun 38**: Templates va embed (html/template, text/template, embed.FS)
+  - ⏳ **Kun 39**: Modern Go: Iterators (iter.Seq), slices, maps, cmp
+  - ⏳ **Kun 40**: Yakuniy loyiha: URL Shortener servis
+<!-- plan:end -->
 
 ## 🌿 Branch strategiyasi (Branch Strategy)
 
@@ -354,7 +373,7 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 
 <div align="center">
 
-### 🎓 30 kun ichida Go dasturlash tilini professional darajada o'zlashtirish
+### 🎓 40 kun ichida Go dasturlash tilini professional darajada o'zlashtirish
 
 **Asosiy maqsadlar:**
 - ✅ Go dasturlash tilining asosiy va murakkab tushunchalarini o'rganish
@@ -368,10 +387,10 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 
 <div align="center">
 
-**Umumiy progress**: **28/30 kun** (93.3% ✅)
+**Umumiy progress**: **33/40 kun** (82.5% ✅)
 
 ```
-████████████████████████████████████░ 93.3%
+███████████████████████████████░░░░░░ 82.5%
 ```
 
 </div>
@@ -385,7 +404,9 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 | **Kun 11-15** | ✅ 100% | Tugallandi | 5/5 |
 | **Kun 16-20** | ✅ 100% | Tugallandi | 5/5 |
 | **Kun 21-25** | ✅ 100% | Tugallandi | 5/5 |
-| **Kun 26-30** | 🔄 60% | Jarayonda | 3/5 |
+| **Kun 26-30** | ✅ 100% | Tugallandi | 5/5 |
+| **Kun 31-35** | 🔄 60% | Jarayonda | 3/5 |
+| **Kun 36-40** | ⏳ 0% | Rejada | 0/5 |
 
 ### 📝 Batafsil Progress
 
@@ -424,12 +445,28 @@ Har bir kun papkasida quyidagi fayllar mavjud:
   - ✅ **Kun 24**: Flags & CLI (Command-line arguments)
   - ✅ **Kun 25**: Logger (Structured logging)
 
-- 🔄 **Kun 26-30**: Loyihalar va amaliyot (60% - 3/5 kun)
+<!-- detail:start -->
+- ✅ **Kun 26-30**: Loyihalar va amaliyot (100% - 5/5 kun)
   - ✅ **Kun 26**: Config Management (Environment variables)
   - ✅ **Kun 27**: Graceful Shutdown & Signal Handling
   - ✅ **Kun 28**: WebSocket & Real-Time Communication
-  - ⏳ **Kun 29**: TBD
-  - ⏳ **Kun 30**: Yakuniy loyiha
+  - ✅ **Kun 29**: gRPC & Protocol Buffers
+  - ✅ **Kun 30**: Caching Patterns (In-Memory & Redis)
+
+- 🔄 **Kun 31-35**: Production ko'nikmalari (60% - 3/5 kun)
+  - ✅ **Kun 31**: Rate Limiting (Token Bucket, IP limiter)
+  - ✅ **Kun 32**: Profiling & Performance (pprof, benchmarks)
+  - ✅ **Kun 33**: Advanced Testing (Mock, Stub, Fake, Fuzz, Golden, httptest)
+  - ⏳ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
+  - ⏳ **Kun 35**: Authentication (Password hashing, JWT, Auth middleware)
+
+- ⏳ **Kun 36-40**: Arxitektura va yakuniy loyiha (0% - 0/5 kun)
+  - ⏳ **Kun 36**: Resilience Patterns (Retry, Exponential Backoff, Circuit Breaker)
+  - ⏳ **Kun 37**: Event-Driven: Pub/Sub va Background Job Queue
+  - ⏳ **Kun 38**: Templates va embed (html/template, text/template, embed.FS)
+  - ⏳ **Kun 39**: Modern Go: Iterators (iter.Seq), slices, maps, cmp
+  - ⏳ **Kun 40**: Yakuniy loyiha: URL Shortener servis
+<!-- detail:end -->
 
 ## 🛠️ Texnologiyalar va Xususiyatlar (Technologies & Features)
 
@@ -509,7 +546,7 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 | **🌍 Til (Language)** | O'zbek / English |
 | **📅 Boshlanish sanasi** | 2026 |
 | **📊 Status** | 🟢 Faol o'rganish jarayonida |
-| **🔄 Oxirgi yangilanish** | Day 28 - WebSocket & Real-Time Communication |
+| **🔄 Oxirgi yangilanish** | Day 33 - Advanced Testing (Mock, Stub, Fake, Fuzz, Golden, httptest) |
 | **📝 License** | MIT |
 
 ---
