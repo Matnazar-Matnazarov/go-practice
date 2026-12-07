@@ -4,7 +4,7 @@
 
 
 ![Go Version](https://img.shields.io/badge/Go-1.18%2B-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-82.5%25-00ADD8?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-85.0%25-00ADD8?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
@@ -291,7 +291,7 @@ Bu loyiha 40 kunlik strukturalashtirilgan o'rganish rejasini taklif qiladi. Har 
   - ✅ **Kun 31**: Rate Limiting (Token Bucket, IP limiter)
   - ✅ **Kun 32**: Profiling & Performance (pprof, benchmarks)
   - ✅ **Kun 33**: Advanced Testing (Mock, Stub, Fake, Fuzz, Golden, httptest)
-  - ⏳ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
+  - ✅ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
   - ⏳ **Kun 35**: Authentication (Password hashing, JWT, Auth middleware)
 - **Kun 36-40**: Arxitektura va yakuniy loyiha
   - ⏳ **Kun 36**: Resilience Patterns (Retry, Exponential Backoff, Circuit Breaker)
@@ -387,10 +387,10 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 
 <div align="center">
 
-**Umumiy progress**: **33/40 kun** (82.5% ✅)
+**Umumiy progress**: **34/40 kun** (85.0% ✅)
 
 ```
-███████████████████████████████░░░░░░ 82.5%
+███████████████████████████████░░░░░░ 85.0%
 ```
 
 </div>
@@ -405,7 +405,7 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 | **Kun 16-20** | ✅ 100% | Tugallandi | 5/5 |
 | **Kun 21-25** | ✅ 100% | Tugallandi | 5/5 |
 | **Kun 26-30** | ✅ 100% | Tugallandi | 5/5 |
-| **Kun 31-35** | 🔄 60% | Jarayonda | 3/5 |
+| **Kun 31-35** | 🔄 80% | Jarayonda | 4/5 |
 | **Kun 36-40** | ⏳ 0% | Rejada | 0/5 |
 
 ### 📝 Batafsil Progress
@@ -453,11 +453,11 @@ Har bir kun papkasida quyidagi fayllar mavjud:
   - ✅ **Kun 29**: gRPC & Protocol Buffers
   - ✅ **Kun 30**: Caching Patterns (In-Memory & Redis)
 
-- 🔄 **Kun 31-35**: Production ko'nikmalari (60% - 3/5 kun)
+- 🔄 **Kun 31-35**: Production ko'nikmalari (80% - 4/5 kun)
   - ✅ **Kun 31**: Rate Limiting (Token Bucket, IP limiter)
   - ✅ **Kun 32**: Profiling & Performance (pprof, benchmarks)
   - ✅ **Kun 33**: Advanced Testing (Mock, Stub, Fake, Fuzz, Golden, httptest)
-  - ⏳ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
+  - ✅ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
   - ⏳ **Kun 35**: Authentication (Password hashing, JWT, Auth middleware)
 
 - ⏳ **Kun 36-40**: Arxitektura va yakuniy loyiha (0% - 0/5 kun)
@@ -546,7 +546,7 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 | **🌍 Til (Language)** | O'zbek / English |
 | **📅 Boshlanish sanasi** | 2026 |
 | **📊 Status** | 🟢 Faol o'rganish jarayonida |
-| **🔄 Oxirgi yangilanish** | Day 33 - Advanced Testing (Mock, Stub, Fake, Fuzz, Golden, httptest) |
+| **🔄 Oxirgi yangilanish** | Day 34 - Clean Architecture REST API (Handler → Service → Repository) |
 | **📝 License** | MIT |
 
 ---
