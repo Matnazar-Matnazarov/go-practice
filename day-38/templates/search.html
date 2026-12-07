@@ -1,0 +1,27 @@
+{{/*
+  search.html — qidiruv natijalari. Bu sahifa XSS (Cross-Site Scripting) himoyasini ko'rsatadi:
+  foydalanuvchi kiritgan .Query BIR NECHTA turli kontekstda chiqariladi va html/template
+  HAR BIRIDA to'g'ri usulda escape qiladi (context-aware escaping).
+*/}}
+{{define "title"}}Qidiruv: {{.Query}}{{end}}
+
+{{define "content"}}
+  {{/* 1. HTML matn konteksti: < > & " ' => &lt; &gt; &amp; &#34; &#39; */}}
+  <h1>“{{.Query}}” bo'yicha natijalar</h1>
+
+  {{/* 2. URL konteksti: bo'shliq => %20, & => %26 va h.k. */}}
+  <p><a href="/search?q={{.Query}}">Bu qidiruvga havola</a></p>
+
+  {{/* 3. JavaScript konteksti: JSON-string sifatida, < kabi xavfsiz ko'rinishda */}}
+  <script>const lastQuery = {{.Query}}; console.log("qidirildi:", lastQuery);</script>
+
+  {{if .Books}}
+    <ul>
+    {{range .Books}}
+      <li><a href="/books/{{.ID}}">{{.Title}}</a> — {{.Author}}</li>
+    {{end}}
+    </ul>
+  {{else}}
+    <p>Hech narsa topilmadi.</p>
+  {{end}}
+{{end}}

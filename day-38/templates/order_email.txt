@@ -1,0 +1,25 @@
+{{- /*
+  order_email.txt — text/template uchun oddiy matnli shablon (email).
+  {{- va -}} — "whitespace trimming": chap/o'ng tomondagi bo'shliq va yangi qatorlarni olib tashlaydi.
+  Shu tufayli izohlar va boshqaruv teglari natijada bo'sh qator qoldirmaydi.
+*/ -}}
+Assalomu alaykum, {{.Customer}}!
+
+Buyurtmangiz #{{.OrderID}} qabul qilindi ({{date .CreatedAt}}).
+
+{{/* range ustida o'zgaruvchilar: $i — indeks, $item — element */ -}}
+{{range $i, $item := .Items -}}
+{{add $i 1}}. {{printf "%-22s" $item.Name}} {{$item.Qty}} x {{som $item.Price}}
+{{end -}}
+{{/* $.Discount — range ichida tashqi ma'lumotga $ orqali murojaat */ -}}
+{{if gt .Discount 0}}
+Chegirma: -{{som .Discount}}
+{{- end}}
+Jami: {{som .Total}}
+
+{{with .Note -}}
+Izoh: {{.}}
+{{end -}}
+Yetkazib berish: {{if .Express}}tezkor (24 soat){{else}}oddiy (3-5 kun){{end}}
+
+Rahmat!
