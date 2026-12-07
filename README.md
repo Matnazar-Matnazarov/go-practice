@@ -4,9 +4,9 @@
 
 
 ![Go Version](https://img.shields.io/badge/Go-1.18%2B-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Progress](https://img.shields.io/badge/Progress-97.5%25-00ADD8?style=for-the-badge)
+![Progress](https://img.shields.io/badge/Progress-100.0%25-00ADD8?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 **Go dasturlash tilini 0 dan o'rganish: 40 kunlik mashqlar va loyihalar**
 
@@ -298,7 +298,7 @@ Bu loyiha 40 kunlik strukturalashtirilgan o'rganish rejasini taklif qiladi. Har 
   - ✅ **Kun 37**: Event-Driven: Pub/Sub va Background Job Queue
   - ✅ **Kun 38**: Templates va embed (html/template, text/template, embed.FS)
   - ✅ **Kun 39**: Modern Go: Iterators (iter.Seq), slices, maps, cmp
-  - ⏳ **Kun 40**: Yakuniy loyiha: URL Shortener servis
+  - ✅ **Kun 40**: Yakuniy loyiha: URL Shortener servis
 <!-- plan:end -->
 
 ## 🌿 Branch strategiyasi (Branch Strategy)
@@ -387,10 +387,10 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 
 <div align="center">
 
-**Umumiy progress**: **39/40 kun** (97.5% ✅)
+**Umumiy progress**: **40/40 kun** (100.0% ✅)
 
 ```
-████████████████████████████████████░ 97.5%
+█████████████████████████████████████ 100.0%
 ```
 
 </div>
@@ -406,7 +406,7 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 | **Kun 21-25** | ✅ 100% | Tugallandi | 5/5 |
 | **Kun 26-30** | ✅ 100% | Tugallandi | 5/5 |
 | **Kun 31-35** | ✅ 100% | Tugallandi | 5/5 |
-| **Kun 36-40** | 🔄 80% | Jarayonda | 4/5 |
+| **Kun 36-40** | ✅ 100% | Tugallandi | 5/5 |
 
 ### 📝 Batafsil Progress
 
@@ -460,12 +460,12 @@ Har bir kun papkasida quyidagi fayllar mavjud:
   - ✅ **Kun 34**: Clean Architecture REST API (Handler → Service → Repository)
   - ✅ **Kun 35**: Authentication (Password hashing, JWT, Auth middleware)
 
-- 🔄 **Kun 36-40**: Arxitektura va yakuniy loyiha (80% - 4/5 kun)
+- ✅ **Kun 36-40**: Arxitektura va yakuniy loyiha (100% - 5/5 kun)
   - ✅ **Kun 36**: Resilience Patterns (Retry, Exponential Backoff, Circuit Breaker)
   - ✅ **Kun 37**: Event-Driven: Pub/Sub va Background Job Queue
   - ✅ **Kun 38**: Templates va embed (html/template, text/template, embed.FS)
   - ✅ **Kun 39**: Modern Go: Iterators (iter.Seq), slices, maps, cmp
-  - ⏳ **Kun 40**: Yakuniy loyiha: URL Shortener servis
+  - ✅ **Kun 40**: Yakuniy loyiha: URL Shortener servis
 <!-- detail:end -->
 
 ## 🛠️ Texnologiyalar va Xususiyatlar (Technologies & Features)
@@ -527,6 +527,7 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 |---------|--------|--------------|
 | **Go 1.18+** | ✅ Minimal | Generics qo'llab-quvvatlash |
 | **Go 1.21+** | ⭐ Tavsiya | Eng so'nggi xususiyatlar |
+| **Go 1.25+** | 🆕 Kun 33-40 | Iteratorlar, `testing/synctest`, `sync.WaitGroup.Go`, `crypto/pbkdf2` |
 
 ### 📚 Qo'shimcha Resurslar
 
@@ -545,8 +546,8 @@ Har bir kun papkasida quyidagi fayllar mavjud:
 |----------|--------|
 | **🌍 Til (Language)** | O'zbek / English |
 | **📅 Boshlanish sanasi** | 2026 |
-| **📊 Status** | 🟢 Faol o'rganish jarayonida |
-| **🔄 Oxirgi yangilanish** | Day 39 - Modern Go: Iterators (iter.Seq), slices, maps, cmp |
+| **📊 Status** | ✅ 40 kunlik reja yakunlandi |
+| **🔄 Oxirgi yangilanish** | Day 40 - Yakuniy loyiha: URL Shortener servis |
 | **📝 License** | MIT |
 
 ---
