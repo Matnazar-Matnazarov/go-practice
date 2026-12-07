@@ -1,0 +1,32 @@
+{{/* index.html — kitoblar ro'yxati. "title" va "content" ni layout.html uchun e'lon qiladi. */}}
+{{define "title"}}Barcha kitoblar{{end}}
+
+{{define "content"}}
+  {{/* len — builtin funksiya: slice uzunligi */}}
+  <h1>Kitoblar <small>({{len .Books}} ta)</small></h1>
+
+  {{/* {{if .Books}} — slice bo'sh bo'lmasa true. Bo'sh slice, 0, "", nil — hammasi false */}}
+  {{if .Books}}
+  <table>
+    <thead><tr><th>#</th><th>Nomi</th><th>Muallif</th><th>Narxi</th><th>Teglar</th></tr></thead>
+    <tbody>
+    {{/* range $i, $b := .Books — indeks va element. $ bilan boshlanadi — template o'zgaruvchisi */}}
+    {{range $i, $b := .Books}}
+      <tr>
+        {{/* add — o'zimiz qo'shgan funksiya (FuncMap): indeks 0 dan boshlanadi, odamlar uchun 1 dan */}}
+        <td>{{add $i 1}}</td>
+        {{/* href ichidagi {{$b.ID}} — URL konteksti, avtomatik URL-escape */}}
+        <td><a href="/books/{{$b.ID}}">{{$b.Title}}</a></td>
+        {{/* | — "pipe" (quvur): chapdagi natija o'ngdagi funksiyaga OXIRGI argument bo'lib uzatiladi */}}
+        <td>{{$b.Author | upper}}</td>
+        <td class="num">{{som $b.Price}}</td>
+        {{/* ichki range: har bir kitob teglari */}}
+        <td>{{range $b.Tags}}<span class="tag">{{.}}</span>{{end}}</td>
+      </tr>
+    {{end}}
+    </tbody>
+  </table>
+  {{else}}
+    <p>Hozircha kitoblar yo'q.</p>
+  {{end}}
+{{end}}

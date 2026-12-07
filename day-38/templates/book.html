@@ -1,0 +1,31 @@
+{{/* book.html — bitta kitob sahifasi */}}
+{{define "title"}}{{with .Book}}{{.Title}}{{end}}{{end}}
+
+{{define "content"}}
+  {{/*
+    {{with .Book}} — .Book nil bo'lmasa, ichkarida "." = .Book bo'ladi.
+    Ichkarida tashqi ma'lumotga $ orqali murojaat qilinadi: $.Year
+  */}}
+  {{with .Book}}
+  <article>
+    <h1>{{.Title}}</h1>
+    <p class="author">Muallif: <strong>{{.Author}}</strong></p>
+    {{/* date — o'zimizning funksiya: time.Time ni "02.01.2006" formatiga */}}
+    <p>Nashr sanasi: {{date .Published}}</p>
+    <p>Narxi: {{som .Price}}</p>
+
+    {{/* Shartlar: lt — "less than" (<), ge — ">=", and/or/not — mantiqiy amallar */}}
+    {{if lt .Price 50000}}
+      <p class="badge cheap">Arzon 👍</p>
+    {{else if ge .Price 100000}}
+      <p class="badge premium">Premium ✨</p>
+    {{end}}
+
+    {{/* Description — template.HTML turida emas, oddiy string: undagi <b> teglar MATN bo'lib ko'rinadi */}}
+    <p class="desc">{{.Description}}</p>
+
+    {{/* $ — eng tashqi ma'lumot (pageData). with ichida ham ishlaydi */}}
+    <p><a href="/">← Barcha kitoblar ({{$.Year}})</a></p>
+  </article>
+  {{end}}
+{{end}}

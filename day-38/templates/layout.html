@@ -1,0 +1,34 @@
+{{/*
+  layout.html — barcha sahifalar uchun umumiy "ramka" (header, footer).
+  Bu blok — TEMPLATE izohi (ochiluvchi qavs + slash-yulduzcha): natijaga umuman chiqmaydi.
+  Diqqat: izoh ichida yulduzcha-slash yozilsa, izoh o'sha joyda tugab qoladi.
+  HTML izohi (<!-- -->) ni html/template xavfsizlik uchun o'zi olib tashlaydi.
+
+  {{define "layout"}} ... {{end}} — "layout" nomli shablonni e'lon qiladi.
+  {{template "content" .}}       — boshqa faylda e'lon qilingan "content" shablonini shu joyga qo'yadi.
+  {{block "title" .}}...{{end}}  — "title" ni e'lon qiladi VA chaqiradi; sahifa uni qayta yozmasa — standart matn.
+  . (nuqta)                       — joriy ma'lumot (Go'dan berilgan pageData struct).
+*/}}
+{{define "layout"}}<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <title>{{block "title" .}}Kutubxona{{end}} · Kun 38</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">📚 Kutubxona</a>
+    {{/* value="{{.Query}}" — atribut ichida ham avtomatik escape qilinadi */}}
+    <form action="/search" method="get">
+      <input type="search" name="q" value="{{.Query}}" placeholder="Kitob yoki muallif...">
+      <button>Qidirish</button>
+    </form>
+  </header>
+  <main>
+    {{template "content" .}}
+  </main>
+  <footer>Go html/template + embed.FS · {{.Year}}</footer>
+</body>
+</html>
+{{end}}
