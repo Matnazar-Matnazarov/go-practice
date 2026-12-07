@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- Kun 40: URL Shortener — oddiy veb-interfeys. embed orqali binar ichida. -->
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qisqa havola · Kun 40</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 560px; margin: 64px auto; padding: 0 16px; color: #1f2933; }
+    h1 { margin-bottom: 4px; }
+    p.sub { color: #7b8794; margin-top: 0; }
+    form { display: grid; gap: 8px; margin-top: 24px; }
+    input, button { font: inherit; padding: 10px 12px; border-radius: 6px; border: 1px solid #cbd2d9; }
+    button { background: #00add8; color: #fff; border: 0; cursor: pointer; }
+    #out { margin-top: 24px; padding: 12px; border-radius: 6px; background: #f5f7fa; min-height: 1.5em; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h1>🔗 Qisqa havola</h1>
+  <p class="sub">Go standart kutubxonasi bilan yozilgan URL shortener</p>
+
+  <form id="f">
+    <input name="url" type="url" placeholder="https://uzun-manzil.uz/..." required>
+    <input name="code" placeholder="O'z kodingiz (ixtiyoriy)">
+    <button>Qisqartirish</button>
+  </form>
+  <div id="out"></div>
+
+  <script>
+    // Forma yuborilganda sahifani qayta yuklamasdan API ga JSON so'rov yuboramiz.
+    const form = document.getElementById("f");
+    const out = document.getElementById("out");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const body = { url: form.url.value, code: form.code.value };
+      const res = await fetch("/api/links", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      const data = await res.json();
+      // textContent — HTML sifatida emas, MATN sifatida qo'yadi (XSS dan himoya, Kun 38).
+      out.textContent = res.ok ? "✅ " + data.short_url : "❌ " + data.error;
+    });
+  </script>
+</body>
+</html>
